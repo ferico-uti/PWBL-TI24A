@@ -1,13 +1,13 @@
 ## Instalasi Node Modules
 
-- API
+- api
 
   ```bash
     cd api
     npm i
   ```
 
-- APP
+- app
 
   ```bash
     cd app
@@ -16,4 +16,4 @@
 
 ## Deskripsi Materi
 
-- 16/12/2026 - Penambahan Fitur Tambah Data (APP).
+- 16/12/2026 - Penambahan Fitur Tambah Data (app).
