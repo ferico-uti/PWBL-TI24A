@@ -1,3 +1,9 @@
+## Cloning Project
+
+```bash
+  git clone https://github.com/ferico-uti/PWBL-TI24A.git  
+```
+
 ## Instalasi Node Modules
 
 - api
